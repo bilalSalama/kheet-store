@@ -1,0 +1,114 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.media {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #efe8db;
+  border: 1px solid var(--line);
+}
+
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+
+.card:hover .media img {
+  transform: scale(1.04);
+}
+
+.badge,
+.sale {
+  position: absolute;
+  top: 12px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 5px 9px;
+  background: var(--paper-2);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+}
+
+.badge {
+  inset-inline-start: 12px;
+}
+
+.sale {
+  inset-inline-end: 12px;
+  background: var(--clay);
+  border-color: var(--clay);
+  color: var(--paper-2);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 14px;
+}
+
+.cat {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+
+.name a:hover {
+  color: var(--clay);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.dots {
+  display: flex;
+  gap: 4px;
+  flex: none;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border: 1px solid rgba(23, 24, 26, 0.18);
+}
+
+.add {
+  margin-top: 10px;
+  padding-block: 11px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  transition:
+    background 0.18s var(--ease),
+    color 0.18s var(--ease);
+}
+
+.add:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+

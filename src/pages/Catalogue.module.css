@@ -1,0 +1,20 @@
+.head {
+  padding-block: 34px 26px;
+}
+
+.title {
+  margin-top: 10px;
+  font-size: clamp(30px, 4vw, 48px);
+  letter-spacing: -0.035em;
+}
+
+.text {
+  margin-top: 10px;
+  max-width: 56ch;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.results {
+  padding-block: 34px 20px;
+}

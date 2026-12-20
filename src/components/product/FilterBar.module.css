@@ -1,0 +1,189 @@
+.bar {
+  border-block: 1px solid var(--line);
+  padding-block: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.top {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  max-width: 420px;
+  height: 42px;
+  padding-inline: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper-2);
+  color: var(--muted);
+}
+
+.search:focus-within {
+  border-color: var(--ink);
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.search input:focus {
+  outline: none;
+}
+
+.clear {
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+}
+
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sortLabel {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+}
+
+.selectWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.selectWrap select {
+  appearance: none;
+  padding: 9px 12px;
+  padding-inline-end: 34px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper-2);
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.selectWrap svg {
+  position: absolute;
+  inset-inline-end: 10px;
+  pointer-events: none;
+  color: var(--muted);
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border: 1px solid var(--line-strong);
+  font-size: 13px;
+  color: var(--ink-soft);
+  transition:
+    background 0.15s var(--ease),
+    color 0.15s var(--ease),
+    border-color 0.15s var(--ease);
+}
+
+.chip:hover {
+  border-color: var(--ink);
+}
+
+.chipActive {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.chipCount {
+  font-family: var(--font-display);
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 260px;
+  flex: 1;
+  max-width: 340px;
+}
+
+.priceLabel {
+  font-size: 11.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.priceLabel strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.price input[type='range'] {
+  flex: 1;
+  accent-color: var(--clay);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.reset {
+  border-bottom: 1px solid var(--line-strong);
+  font-size: 12px;
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .top {
+    flex-wrap: wrap;
+  }
+
+  .search {
+    max-width: none;
+    width: 100%;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .price {
+    max-width: none;
+  }
+}

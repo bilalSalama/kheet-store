@@ -1,0 +1,23 @@
+{
+  "name": "kheet-store",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "خيط — متجر ملابس عربي مبني بـ React + Vite، مشروع بورتفوليو كامل",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/alexandria": "^5.3.1",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}

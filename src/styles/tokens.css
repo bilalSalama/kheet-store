@@ -1,0 +1,47 @@
+/* ------------------------------------------------------------------
+   هوية خيط — كل الألوان والمسافات والخطوط من هنا.
+   الشكل مقصود يكون تحريري (editorial): زوايا حادة، خطوط رفيعة،
+   ومسافات واسعة — مش كروت مدوّرة ولا ستايل داشبورد.
+------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+
+  --font-display: 'Alexandria Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
+
+  --paper: #f5f6f2;
+  --paper-2: #fdfefb;
+  --ink: #101720;
+  --ink-soft: #333c47;
+  --muted: #66707a;
+  --line: #d3d8d3;
+  --line-strong: #a9b2ac;
+  --clay: #1d4267;
+  --clay-deep: #14314e;
+  --clay-tint: #e2e9f0;
+  --moss: #9a6a2a;
+
+  --r: 2px;
+  --r-lg: 3px;
+
+  --shell: 1240px;
+  --gutter: 32px;
+
+  --step-0: 15px;
+  --step-1: 17px;
+  --step-2: 21px;
+  --step-3: 28px;
+  --step-4: 40px;
+  --step-5: 56px;
+  --step-6: 76px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --gutter: 20px;
+    --step-5: 38px;
+    --step-6: 44px;
+  }
+}
